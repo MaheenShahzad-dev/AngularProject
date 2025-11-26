@@ -1,0 +1,36 @@
+<div class="flex flex-col gap-10  w-100 h-50 justify-center items-center"> 
+    <div class="w-[30%] bg-red-950 flex  justify-center items-center
+    h-[150px] rounded"    [@fadeInOut]="isVisible ? 'visible' : 'hidden'">
+    <h1 class="text-2xl font-bold font-mono text-white"
+  >Fade In & out animation </h1>
+    
+
+</div>
+
+<button (click)="toggle()" class="bg-red-950 rounded px-4 py-2 text-white font-bold font-mono">Toggle</button>
+
+</div>
+
+<div class="flex flex-col gap-10  w-100 h-50 justify-center items-center"> 
+    <div class="w-[30%] bg-red-950 flex  justify-center items-center
+    h-[150px] rounded"    [@slideInOut]="isSlide  ? 'in' : 'out'">
+    <h1 class="text-2xl font-bold font-mono text-white"
+    >Slide In & out animation </h1>
+    
+    
+</div>
+
+<button (click)="toggle2()" class="bg-red-950 rounded px-4 py-2 text-white font-bold font-mono">Toggle</button>
+
+</div>
+
+<div class="flex flex-col gap-10  w-100 h-50 justify-center items-center"> 
+<ul class="w-[30%] bg-red-950 flex flex-col gap-2  justify-center items-center
+h-[150px] rounded overflow-auto">
+    <li class=" font-bold font-sans text-white tracking-[1px]" *ngFor="let i of items" [@ListAnimation]>
+        {{i}}
+    </li>
+</ul>
+<button (click)="add()" class="bg-red-950 rounded px-4 py-2 text-white font-bold font-mono">Add</button>
+
+    </div>

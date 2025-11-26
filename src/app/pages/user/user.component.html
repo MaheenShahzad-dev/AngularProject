@@ -1,0 +1,56 @@
+<h1>UserList</h1>
+
+
+
+
+
+
+
+    <table class="table">
+        <thead>
+          <tr>
+            <th scope="col">name</th>
+            <th scope="col">email</th>
+            <th scope="col">street</th>
+            <th scope="col">city</th>
+          </tr>
+        </thead>
+        <tbody >
+          <tr  *ngFor="let u of User">
+           
+            <td>{{u.name}}</td>
+            <td>{{u.email}}</td>
+            <td>{{u.address.street}}</td>
+            <td>{{u.address.city}}</td>
+          </tr>
+      
+        
+        </tbody>
+      </table>
+
+  
+<div class="d-flex  justify-content-center align-items-center  border-2 border-dark">
+
+      <form [formGroup]="userfoam" (ngSubmit)="addUser()">
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">name</label>
+          <input type="text" class="form-control"  formControlName="name" >
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputPassword1" class="form-label">email</label>
+          <input type="text" class="form-control"  formControlName="email"  >
+        </div>
+        <div class="mb-3">
+            <div class="div" formGroupName="address">
+            <label for="exampleInputPassword1" class="form-label">street</label>
+            <input type="text" class="form-control"  formControlName="street" >
+          </div>
+          <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">city</label>
+            <input type="text" class="form-control"  formControlName="city">
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+
+    </div>

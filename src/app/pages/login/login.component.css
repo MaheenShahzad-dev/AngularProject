@@ -1,0 +1,21 @@
+
+
+mat-card{
+    width:50%;
+    display: flex;
+    justify-self: center;
+margin-top: 5rem;
+padding: 1rem;
+
+gap: 20px;
+align-items: center;
+height: 100vh;
+
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+gap: 10px;
+}

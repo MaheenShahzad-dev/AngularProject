@@ -1,0 +1,23 @@
+
+<div class="mt-5">
+
+<p>DATE:{{today | date:'fullDate'}}</p>
+<p>currency:{{price | currency:'USD'}}</p>
+<P>LOWERCASE:{{user.name | lowercase}}</P>
+<P>Uppercase:{{user.name | uppercase}}</P>
+<p>Json:{{user | json}}</p>
+
+
+<h2>paragraph</h2>
+<p>{{"Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt illo quasi accusamus excepturi saepe neque possimus. Animi, in perferendis hic facere, nihil laboriosam earum modi quas necessitatibus reprehenderit reiciendis officia!" | file: 8}}</p>
+
+<input type="text" [[*ngModel = ]]>
+
+<ul>
+    <li *ngFor="let u of User | filter:search:'name'">
+    {{u.name}} -{{u.email}}
+</li>
+</ul>
+</div>
+
+

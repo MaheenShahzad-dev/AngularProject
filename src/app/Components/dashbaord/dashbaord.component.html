@@ -1,0 +1,97 @@
+<div class=" bg-black flex">
+<!-- Sidebar  -->
+
+<div class="flex flex-col bg-black w-66 border-r border-gray-500">
+
+
+<div class="text-white text-2xl mx-5 py-4 border-b border-gray-500 font-sans font-thin uppercase" i18n>
+     <span class="text-orange-500  " > Admin </span> Panel</div>
+
+<nav class="flex-1">
+
+    <a href="#" class="block  text-white font-sans text-lg py-3 mt-3 px-4   hover:bg-gray-950" i18n>
+        Dashboard
+    </a>
+    <a href="#" class="block  text-white font-sans text-lg py-3 mt-1 px-4   hover:bg-gray-950" i18n>
+        Users
+    </a>
+   
+    <a href="#" class="block  text-white font-sans text-lg py-3 mt-1 px-4   hover:bg-gray-950" i18n>
+        Orders
+    </a>
+    <a href="#" class="block  text-white font-sans text-lg py-3 mt-1 px-4   hover:bg-gray-950" i18n>
+        Purchases
+    </a>
+    <a href="#" class="block  text-white font-sans text-lg py-3 mt-1 px-4   hover:bg-gray-950" i18n>
+        Settings
+    </a>
+</nav>
+
+
+
+
+</div>
+<!-- Content  -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 shadow gap-28 p-6   mt-2">
+
+<div class="rounded  border border-gray-500 px-12 py-3  text-white font-sans ">
+    <h1 class=" text-2xl mb-2 text-center uppercase font-thin" i18n>Users</h1>
+    <p class="mt-2 text-xl tex" i18n>Total: <span class="text-orange-400 text-2xl" >1500</span></p>
+</div>
+
+<div class="rounded  border border-gray-500 px-12 py-3 text-white font-sans">
+    <h1 class=" text-2xl mb-2 text-center uppercase font-thin"  i18n>Orders</h1>
+    <p class="mt-2 text-xl" i18n>Total: <span class="text-orange-400 text-2xl"  >500</span></p>
+</div>
+<div class="rounded  border border-gray-500 px-12 py-3 text-white font-sans">
+    <h1 class=" text-2xl mb-2 text-center uppercase font-thin"  i18n>Revenue</h1>
+    <p class="mt-2 text-xl" i18n>Total: <span class="text-orange-400 text-2xl"  >Rs 200000</span></p>
+</div>
+<div class="p-6 border border-gray-500 ">
+   <div class="overflow-x-auto  overflow-y-hidden">
+<table class="min-w-100 shadow divide-y divide-gray-500 text-white">
+    <thead class="bg-gray-950">
+       
+        <th   class="px-6 py-3  font-xs text-left  font-sans" i18n>Name</th>
+        <th  class="px-6 py-3  font-xs text-left  font-sans" i18n>Email</th>
+        <th  class="px-6 py-3  font-xs text-left  font-sans" i18n>Phone</th>
+        <th  class="px-6 py-3  font-xs text-left  font-sans" i18n>
+          Actions
+        </th>
+    </thead>
+    <tbody class="divide-y divide-gray-500">
+<tr *ngFor="let user of users">
+
+    <td class="whitespace-nowrap px-6 py-3 text-left">{{user.name}}</td>
+    <td class="whitespace-nowrap px-6 py-3 text-left">{{user.email}}</td>
+    <td class="whitespace-nowrap px-6 py-3 text-left">{{user.number}}</td>
+    <td class="flex gap-2 mt-2">
+        <button class="btn border border-white text-white bg-green-500" i18n>Edit</button>
+        <button class="btn border border-white text-white bg-red-500" i18n>Delete</button>
+    </td>
+</tr>
+    </tbody>
+</table>
+
+   </div>
+    
+    </div>
+    
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+</div>

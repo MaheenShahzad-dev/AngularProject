@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="2751481166720911452" datatype="html">
+        <source><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-orange-500  &quot; &gt;"/> Admin <x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> Panel</source>
+    
+        <target><x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-orange-500  &quot; &gt;"/> ایڈمن <x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> پینل</target>
+
+    
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">8,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1137318306951557633" datatype="html">
+        <source> Dashboard </source>
+        <target>ڈیش بورڈ</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4228319514212568219" datatype="html">
+        <source> Users </source>
+           <target>صارفین</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">16,17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7339788754921011684" datatype="html">
+        <source> Orders </source>
+          <target>احکامات</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7668004358207720915" datatype="html">
+        <source> Purchases </source>
+           <target>خریداریاں</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">23,24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4426319772533875265" datatype="html">
+        <source> Settings </source>
+         <target>ترتیبات</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4555457172864212828" datatype="html">
+        <source>Users</source>
+           <target>صارفین</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">38,39</context>
+        </context-group>
+      </trans-unit>
+       <trans-unit id="8450815934629247072" datatype="html">
+        <source>Total: <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-orange-400 text-2xl&quot;  &gt;"/>Rs 200000<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
+                    <target>کل: <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-orange-400 text-2xl&quot;  &gt;"/>400000<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">48,50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6575195871133210332" datatype="html">
+        <source>Orders</source>
+             <target>احکامات</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">43,44</context>
+        </context-group>
+      </trans-unit>
+       <trans-unit id="8450815934629247072" datatype="html">
+                    <target>کل: <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-orange-400 text-2xl&quot;  &gt;"/>5000<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">48,50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1836325341458112664" datatype="html">
+        <source>Revenue</source>
+               <target>آمدنی</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">47,48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8450815934629247072" datatype="html">
+                    <target>کل: <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;text-orange-400 text-2xl&quot;  &gt;"/>Rs 200000<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">48,50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8953033926734869941" datatype="html">
+        <source>Name</source>
+                       <target>نام</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">55,56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4768749765465246664" datatype="html">
+        <source>Email</source>
+                       <target>ای میل</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">56,57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3262236020277300799" datatype="html">
+        <source>Phone</source>
+                       <target>فون</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">57,58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4360239040231802726" datatype="html">
+        <source> Actions </source>
+                       <target>اعمال</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7585826646011739428" datatype="html">
+        <source>Edit</source>
+                       <target>ترمیم</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">69,70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7022070615528435141" datatype="html">
+        <source>Delete</source>     
+                  <target>حذف</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/Components/dashbaord/dashbaord.component.html</context>
+          <context context-type="linenumber">70,71</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
